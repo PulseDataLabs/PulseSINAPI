@@ -1,6 +1,6 @@
 {
-  "timestamp": "2027-01-01T13:25:45.479238",
-  "elapsed_seconds": 0.4491457939147949,
+  "timestamp": "2027-01-02T11:58:04.013374",
+  "elapsed_seconds": 0.4594848155975342,
   "status": "success",
   "summary": {
     "total": 2,
@@ -11,15 +11,15 @@
   "scrapers": {
     "sinapi_composicoes": {
       "status": "success",
-      "elapsed_seconds": 0.40739870071411133,
+      "elapsed_seconds": 0.4469475746154785,
       "error": null,
-      "timestamp": "2027-01-01T13:25:45.479311"
+      "timestamp": "2027-01-02T11:58:04.013437"
     },
     "sinapi_insumos": {
       "status": "success",
-      "elapsed_seconds": 0.4483354091644287,
+      "elapsed_seconds": 0.45885276794433594,
       "error": null,
-      "timestamp": "2027-01-01T13:25:45.479311"
+      "timestamp": "2027-01-02T11:58:04.013437"
     }
   },
   "drifts": {}
